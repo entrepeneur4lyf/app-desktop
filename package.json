@@ -220,7 +220,7 @@
     "strip-html-comments": "^1.0.0",
     "style-loader": "^0.23.1",
     "style-resources-loader": "^1.2.1",
-    "tar": "^6.1.11",
+    "tar": "^7.5.7",
     "ts-jest": "^26.4.4",
     "ts-loader": "^9.3.0",
     "ts-node": "^9.1.1",
