@@ -121,7 +121,7 @@
     "react-lazylog": "^4.5.3",
     "remarkable": "^2.0.1",
     "request": "^2.88.2",
-    "semver": "^7.3.2",
+    "semver": "^7.5.2",
     "simple-git": "^2.21.0",
     "sudo-prompt": "^9.2.1",
     "tiny-pinyin": "^1.3.2",
