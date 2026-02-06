@@ -231,7 +231,7 @@
     "typescript-plugin-css-modules": "^3.4.0",
     "url-loader": "^4.1.0",
     "utf-8-validate": "^5.0.3",
-    "webpack": "^5.72.0",
+    "webpack": "^5.104.1",
     "webpack-bundle-analyzer": "^4.4.2",
     "webpack-cli": "^4.9.2",
     "yargs": "^15.4.1"
