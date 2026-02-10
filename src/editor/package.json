@@ -17,7 +17,7 @@
     "build": "npm run clean && cross-env NODE_OPTIONS='--max-old-space-size=16384' run-p build:*"
   },
   "dependencies": {
-    "axios": "^0.20.0"
+    "axios": "^1.13.5"
   },
   "devDependencies": {
     "@types/node": "^17.0.19",
